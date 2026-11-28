@@ -112,6 +112,11 @@ fieldset {
     margin-top: 0;
 }
 
+.req {
+    color: #b00020;
+    font-weight: bold;
+}
+
 input[type="radio"],
 input[type="checkbox"] {
     width: 18px;
