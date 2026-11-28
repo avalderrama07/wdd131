@@ -1,0 +1,137 @@
+:root {
+    --primary-color: #3e348b;
+    --accent-color: #f8b801;
+    --bg-color: #f9f9f9;
+    --card-bg: #ebe8f5;
+    --text-color: #222222;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Rubik', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.5;
+}
+
+header, footer {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    text-align: center;
+    padding: 1.5rem;
+}
+
+header {
+    border-bottom: 5px solid var(--accent-color);
+}
+
+main {
+    max-width: 500px;
+    margin: 1.5rem auto;
+    padding: 0 1rem;
+}
+
+form {
+    background-color: var(--card-bg);
+    padding: 1.5rem;
+    border-radius: 8px;
+    border: solid 1px #cccccc;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+label, fieldset, input[type="submit"] {
+    margin-top: 0.75rem;
+}
+
+label span, legend span {
+    font-weight: 400;
+    font-size: 0.80rem;
+    color: #444444;
+}
+
+form > label:first-child {
+    margin-top: 0;
+}
+
+label {
+    margin-bottom: 0;
+}
+
+select,
+input[type="date"],
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 0.7rem;
+    border: 1px solid #999999;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 1rem;
+    background-color: #ffffff;
+}
+
+fieldset {
+    border: none;
+    padding: 0;
+}
+
+.stars {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.stars label { 
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1.1rem;
+    cursor: pointer;
+    color: var(--text-color); 
+    margin-top: 0;   
+}
+
+.checkbox-group legend {
+    padding-bottom: 0.65rem;
+}
+
+.checkbox-group label {
+    display: flex;
+    gap: 0.5rem;
+    font-weight: 400;
+    color: var(--text-color);
+    margin-bottom: 0.4rem;
+    cursor: pointer;
+    margin-top: 0;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--primary-color);
+}
+
+input[type="submit"] {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 1.2rem;
+    padding: 1rem;
+    width: 100%;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 1.25rem;
+}
+
+input[type="submit"]:hover {
+    background-color: #2d2568;
+}
