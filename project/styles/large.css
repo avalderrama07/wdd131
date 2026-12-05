@@ -1,0 +1,26 @@
+@media screen and (min-width: 1000px) {
+    #menu {
+        display: none;
+    }
+
+    nav {
+        width: auto;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-direction: row;
+        width: auto;
+        gap: 1.5rem;
+    }
+
+    .home-grid {
+        grid-template-columns: 1fr 1fr;
+        align-items: start;
+
+    }
+
+    .catalog-grid {
+        grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    }
+}

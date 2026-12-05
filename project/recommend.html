@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lima Literary Circle | Recommend</title>
+    <meta name="author" content="Aron Valderrama">
+    <meta name="description"
+        content="Share your favorite book recommendations with the Lima Literary Circle community using our online submission form.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&family=Rubik:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/large.css">
+    <script src="scripts/main.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="brand">
+            <img src="images/book-logo.svg" alt="Lima Literary Circle Logo" width="50" height="50">
+            <h1>Lima Literary Circle</h1>
+        </div>
+        <button id="menu" aria-label="Menu">☰</button>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="catalog.html">Catalog</a></li>
+                <li><a href="recommend.html" class="active">Recommend</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="form-section">
+            <h2>Recommend a Book</h2>
+            <p>Have a book  you think our club shoul read next? Share it with us below!</p>
+
+            <form id="recommend-form" class="book-form">
+                <label for="readerName">Your Name: <span class="req">*</span></label>
+                <input type="text" id="readerName" name="readerName" required>
+
+                <label for="bookTitle">Book Title: <span class="req">*</span></label>
+                <input type="text" id="bookTitle" name="bookTitle" required>
+
+                <label for="bookAuthor">Author: <span class="req">*</span></label>
+                <input type="text" id="bookAuthor" name="bookAuthor" required>
+
+                <label for="bookGenre">Genre: <span class="req">*</span></label>
+                <select id="bookGenre" name="bookGenre" required>
+                    <option value="" disabled selected>Select a genre...</option>
+                    <option value="Fantasy">Fantasy</option>
+                    <option value="Mystery">Mystery</option>
+                    <option value="Sci-Fi">Sci-Fi</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label for="reason">Why do you recommend this book?: <span class="req">*</span></label>
+                <textarea id="reason" name="reason" rows="4" required></textarea>
+
+                <input type="submit" value="Submit Recommendation" class="btn">
+            </form>
+
+            <div id="form-feedback" class="feedback-box hidden"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="currentyear"></span> &bull; Aron Valderrama &bull; Perú</p>
+        <p id="lastModified"></p>
+        <p><a href="references.html">References</a></p>
+    </footer>
+</body>
+
+</html>
